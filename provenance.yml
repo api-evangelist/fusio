@@ -71,6 +71,9 @@ artifacts:
   heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/fusio-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -578,7 +581,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -629,21 +632,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -654,6 +642,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/fusio-lifecycle.yml:
@@ -813,18 +804,144 @@ artifacts:
   openapi/fusio-webhook-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/fusio-account-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-action-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-agent-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-app-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-audit-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-authorization-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/fusio-authorization-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/fusio-backend-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/fusio-backup-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-bundle-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-category-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-config-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-connection-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/fusio-consumer-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/fusio-cronjob-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-dashboard-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-event-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-firewall-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-form-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-generator-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-grant-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-identity-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-log-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-marketplace-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-operation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-page-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-payment-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-plan-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-rate-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-role-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-schema-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-scope-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-sdk-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-specification-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-statistic-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-system-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/fusio-system-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/fusio-taxonomy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-tenant-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-test-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-token-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-transaction-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-trash-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-trigger-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-user-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fusio-webhook-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/fusio-packages.yml:
     method: searched
     evidence: declared in the artifact
